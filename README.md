@@ -4,11 +4,7 @@
 
 Hello! I'm an undergraduate student at **Hankuk University of Foreign Studies**, majoring in **Environmental Science** with a double major in **Computer Engineering**.
 
-I am interested in exploring how software and computing technologies can help address environmental challenges.
-
-I am currently an undergraduate research student in a **Water Quality Laboratory**, where I am gaining hands-on experience in environmental research.
-
-My goal is to combine environmental science with software development to create practical solutions for real-world problems.
+As an undergraduate research student in a **Water Quality Laboratory**, I am gaining hands-on experience and exploring how computing can help address environmental challenges.
 
 ---
 
@@ -41,7 +37,6 @@ My goal is to combine environmental science with software development to create 
 - Water Quality & Environmental Monitoring
 - Software Development
 - Environmental Data Analysis
-- Computational Applications in Environmental Science
 
 ## 🚀 Planned Projects
 
@@ -58,7 +53,6 @@ My goal is to combine environmental science with software development to create 
 
 - Strengthen my programming and software development skills.
 - Apply computational methods to environmental data and water quality research.
-- Develop interdisciplinary expertise connecting environmental science and computer engineering.
 
 ## 🎵 Fun Fact
 
